@@ -40,40 +40,38 @@ body{
 .navtop a{
 	font-size: 16px;
 	float: left;
-	margin-left: 80px;
+	margin-right: 6vw;
 	margin-top: 14px;
 	text-align: start;}
 .navfrag {font-size:14px;margin-top:0px;margin-bottom:0px;}
 .navfrag a{float:left;margin-right:20px;}
 .navfrag a:link { text-decoration:none;}
-.navfrag::after {content: "";display: block;clear: both;}
 #logo{
 	text-align: right;
-	width: 240px;
+	width: 18vw;
 	font-size: 16px;
-	margin-left:40px;
 }
 .column{
-	width: 285px;
+	width: 18vw;
 	float: right;
 	position: fixed;
 	text-align: right;
 	margin-top: 104px;
 }
 .navside{
-	width: 285px;
+	width: 18vw;
 	height: 100%;
 	position: fixed;
 	float: right;
 	text-align: right;
 	padding-top: 80vh;
-	padding-right: 75px;
+	padding-right: 6vw;
 	margin-top:60px;
 	background-image:url("paper.jpg")
 }
 .content {
 	width:55%;
-	padding-left:360px;
+	padding-left:24vw;
 	padding-bottom:100px;
 }
 .music{width:750px;}
