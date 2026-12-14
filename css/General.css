@@ -21,7 +21,7 @@ p::selection,a::selection,h1::selection,h2::selection,h3::selection,h4::selectio
 
 p{font-size: 16px;}
 
-h3{margin-top: 0px;}
+h3{margin-top:2px;}
 h5{margin-top:8px;}
 
 img{width: 100%;}
@@ -29,7 +29,7 @@ img{width: 100%;}
 body{
 	margin-top: 0 auto;
 	padding:0px;}
-.blanktop{height: 110px;}
+.blanktop{height: 13vh;}
 .blankbottom{height: 110px;}
 .navtop{
 	width: 100%;
@@ -57,7 +57,7 @@ body{
 	float: right;
 	position: fixed;
 	text-align: right;
-	margin-top: 11.5vh;
+	margin-top: 13vh;
 }
 .navside{
 	width: 18vw;
@@ -74,6 +74,7 @@ body{
 	width:55%;
 	padding-left:24vw;
 	padding-bottom:10vh;
+	margin-top:7px;
 }
 .music{width:750px;}
 .content p{
