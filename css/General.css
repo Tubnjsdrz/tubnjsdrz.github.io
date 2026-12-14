@@ -33,7 +33,7 @@ body{
 .blankbottom{height: 110px;}
 .navtop{
 	width: 100%;
-	height: 110px;
+	height: 13vh;
 	position: fixed;
 	margin-top: 0;
 	background-image:url("paper.jpg");
@@ -57,7 +57,7 @@ body{
 	float: right;
 	position: fixed;
 	text-align: right;
-	margin-top: 104px;
+	margin-top: 11.5vh;
 }
 .navside{
 	width: 18vw;
@@ -65,7 +65,7 @@ body{
 	position: fixed;
 	float: right;
 	text-align: right;
-	padding-top: 80vh;
+	padding-top: 77vh;
 	padding-right: 6vw;
 	margin-top:60px;
 	background-image:url("paper.jpg")
