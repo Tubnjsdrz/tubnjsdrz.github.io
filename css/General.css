@@ -36,7 +36,8 @@ body{
 	height: 13vh;
 	position: fixed;
 	margin-top: 0;
-	background-image:url("paper.jpg");
+	background-image: url("paper.jpg");
+	z-index: 1;
 }
 .navtop a{
 	font-size: 16px;
@@ -58,7 +59,7 @@ body{
 	position: fixed;
 	text-align: right;
 	padding-top: 13vh;
-	margin-top: -5px;
+	margin-top: -6px;
 }
 .navside{
 	width: 18vw;
