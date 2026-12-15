@@ -2,7 +2,6 @@
 /* CSS Document */
 *{ margin:0; padding:0;}
 body{background-image:url("paper.jpg"); overflow-x:clip;}
-body::before{content:""; position:fixed; inset:-150px 0; background:url("paper.jpg"); z-index:-1;}
 
 
 
@@ -21,7 +20,7 @@ p::selection,a::selection,h1::selection,h2::selection,h3::selection,h4::selectio
 
 p{font-size: 16px;}
 
-h3{margin-top:2px;}
+h3{margin-top:0px;}
 h5{margin-top:8px;}
 
 img{width: 100%;}
@@ -45,9 +44,9 @@ body{
 	margin-right: 6vw;
 	margin-top: 14px;
 	text-align: start;}
-.navfrag {font-size:14px;margin-top:0px;margin-bottom:0px;}
+.navfrag {position:fixed; height:40px; width:100%; font-size:14px; padding-top:6px; background-image: url("paper.jpg");}
 .navfrag a{float:left;margin-right:20px;}
-.navfrag a:link { text-decoration:none;}
+.navfrag a:link {text-decoration:none;}
 #logo{
 	text-align: right;
 	width: 18vw;
@@ -59,17 +58,18 @@ body{
 	position: fixed;
 	text-align: right;
 	padding-top: 13vh;
-	margin-top: -3px;
+	margin-top: -5px;
 }
 .navside {
-	bottom: 0;
 	width: 18vw;
+	height:100vh;
 	padding-right: 6vw;
-	padding-bottom: 12vh;
+	padding-bottom: 10vh;
 	position: fixed;
 	display: flex;
 	flex-direction: column;
 	justify-content: flex-end;
+	bottom: 0;
 	text-align: right;
 	background-image:url("paper.jpg")
 }
