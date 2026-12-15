@@ -2,6 +2,8 @@
 /* CSS Document */
 *{ margin:0; padding:0;}
 body{background-image:url("paper.jpg"); overflow-x:clip;}
+html::before{content:""; position:fixed; inset:-150px 0; background:url("paper.jpg"); z-index:-1;}
+/* body::before{content:""; position:fixed; inset:-150px 0; background:url("paper.jpg"); z-index:-1;} */
 
 a{text-decoration: none;}
 a:link { text-decoration:none;color: black}
@@ -71,11 +73,10 @@ body{
 	justify-content: flex-end;
 	bottom: 0;
 	text-align: right;
-	background-image:url("paper.jpg")
 }
 .content {
 	width:55%;
-	padding-left:24vw;
+	margin-left:24vw;
 	padding-bottom:10vh;
 	margin-top:0px;
 }
@@ -134,4 +135,4 @@ body{
 .article p{margin-top:12px;}
 .tpa a{margin-top:20px;display:block;}
 .tpa a:link{}
-body{font-family:STSong;}
+/* body{font-family:STSong;} */
