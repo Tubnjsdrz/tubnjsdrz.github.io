@@ -64,9 +64,8 @@ body{
 .navside {
 	bottom: 0;
 	width: 18vw;
-	height: 100vh;
 	padding-right: 6vw;
-	padding-bottom: 10vh;
+	padding-bottom: 12vh;
 	position: fixed;
 	display: flex;
 	flex-direction: column;
