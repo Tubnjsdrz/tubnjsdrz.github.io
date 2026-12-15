@@ -2,7 +2,6 @@
 /* CSS Document */
 *{ margin:0; padding:0;}
 body{background-image:url("paper.jpg"); overflow-x:clip;}
-html::before{content:""; position:fixed; inset:-150px 0; background:url("paper.jpg"); z-index:-1;}
 
 a{text-decoration: none;}
 a:link { text-decoration:none;color: black}
