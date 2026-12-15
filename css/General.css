@@ -57,7 +57,8 @@ body{
 	float: right;
 	position: fixed;
 	text-align: right;
-	margin-top: 13vh;
+	padding-top: 13vh;
+	margin-top: -5px;
 }
 .navside{
 	width: 18vw;
@@ -76,7 +77,6 @@ body{
 	padding-bottom:10vh;
 	margin-top:0px;
 }
-.music{width:750px;}
 .content p{
 	margin-top: 20px;
 	line-height:22px;
@@ -86,6 +86,7 @@ body{
 .content h6{
 	margin-top: 10px;
 }
+.music{width:750px;}
 .photo img{width:100%;}
 .photo p{float:right;font-size:10px;text-indent:0;margin-top:0;margin-top:0;margin-bottom:30px;}
 .photo {width:800px}
