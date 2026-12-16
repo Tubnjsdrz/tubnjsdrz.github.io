@@ -46,7 +46,7 @@ body{
 	margin-right: 6vw;
 	margin-top: 14px;
 	text-align: start;}
-.navfrag {position:fixed; height:38px; width:48vw; font-size:14px; padding-top:6px; background-image: url("paper.jpg");}
+.navfrag {position:fixed; height:38px; width:60vw; font-size:14px; padding-top:6px; background-image: url("paper.jpg");}
 .navfrag a{float:left;margin-right:20px;}
 .navfrag a:link {text-decoration:none;}
 #logo{
